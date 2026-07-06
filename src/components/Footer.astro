@@ -1,4 +1,6 @@
 ---
+import Email from './Email.astro';
+
 const year = new Date().getFullYear();
 ---
 
@@ -8,7 +10,7 @@ const year = new Date().getFullYear();
     <div class="footer-links">
       <a href="https://github.com/yangro622" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/tianyi-robert-yang-36366235" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="mailto:tianyi.robert.yang@gmail.com">Email</a>
+      <Email>Email</Email>
     </div>
   </div>
 </footer>
@@ -35,11 +37,11 @@ const year = new Date().getFullYear();
     gap: var(--space-md);
   }
 
-  .footer-links a {
+  .footer-links :global(a) {
     color: var(--c-text-muted);
   }
 
-  .footer-links a:hover {
+  .footer-links :global(a:hover) {
     color: var(--c-text);
   }
 </style>
