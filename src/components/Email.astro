@@ -1,0 +1,14 @@
+---
+// Renders an email link without the address appearing in the static HTML.
+// The user and domain are stored reversed; a client-side script assembles
+// the real mailto: so bulk scrapers harvesting the page source don't get it.
+---
+
+<a href="#" data-eu="gnay.trebor.iynait" data-ed="moc.liamg"><slot>Email</slot></a>
+
+<script>
+  const reverse = (s: string) => s.split('').reverse().join('');
+  document.querySelectorAll<HTMLAnchorElement>('a[data-eu]').forEach((a) => {
+    a.href = `mailto:${reverse(a.dataset.eu!)}@${reverse(a.dataset.ed!)}`;
+  });
+</script>

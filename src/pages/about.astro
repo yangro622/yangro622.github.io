@@ -1,14 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
+import Email from '../components/Email.astro';
 ---
 
-<Base title="About" description="About Robert Yang — software engineer, math PhD, South Bay.">
+<Base title="About" description="About Robert Yang — software engineer, math PhD, Bay Area.">
   <h1>About</h1>
 
   <section class="bio">
     <p>
-      I'm Robert Yang (杨天一) — a software engineer at Meta, based in the South Bay with my wife
-      and two young kids.
+      I'm Robert Yang (杨天一) — a software engineer at Meta, based in the Bay Area with my family.
     </p>
     <p>
       My path to software engineering is a bit unusual: I came up through competitive mathematics,
@@ -56,15 +56,15 @@ import Base from '../layouts/Base.astro';
   <section class="section">
     <h2>Personal</h2>
     <p>
-      I live in the South Bay with my wife of 13+ years and our two kids. Outside of work I'm
-      into climbing, basketball, and functional programming. I'm a native Mandarin speaker.
+      I live in the Bay Area with my family. Outside of work I'm into climbing, basketball,
+      and functional programming. I'm a native Mandarin speaker.
     </p>
   </section>
 
   <section class="section links">
     <a href="https://www.linkedin.com/in/tianyi-robert-yang-36366235" target="_blank" rel="noopener">LinkedIn &rarr;</a>
     <a href="https://github.com/yangro622" target="_blank" rel="noopener">GitHub &rarr;</a>
-    <a href="mailto:tianyi.robert.yang@gmail.com">Email &rarr;</a>
+    <Email>Email &rarr;</Email>
   </section>
 </Base>
 
@@ -122,7 +122,7 @@ import Base from '../layouts/Base.astro';
     flex-wrap: wrap;
   }
 
-  .links a {
+  .links :global(a) {
     font-size: 0.875rem;
   }
 </style>
